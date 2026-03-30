@@ -10,11 +10,22 @@
         android:padding="16dp">
 
         <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="État sécurité"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:paddingBottom="16dp"
+            android:textStyle="bold" />
+
+        <TextView
             android:id="@+id/tvHello"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Hello JNI"
             android:textSize="20sp"
+            android:gravity="center"
             android:paddingBottom="12dp" />
 
         <TextView
@@ -22,24 +33,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Factoriel"
-            android:textSize="20sp"
-            android:paddingBottom="12dp" />
-
-        <TextView
-            android:id="@+id/tvReverse"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Reverse String"
-            android:textSize="20sp"
-            android:paddingBottom="12dp" />
-
-        <TextView
-            android:id="@+id/tvArray"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Somme tableau"
-            android:textSize="20sp"
-            android:paddingBottom="12dp" />
+            android:textSize="18sp"
+            android:gravity="center" />
 
     </LinearLayout>
 </ScrollView>

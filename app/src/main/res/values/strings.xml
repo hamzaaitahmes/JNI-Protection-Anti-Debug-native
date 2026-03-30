@@ -1,3 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">JNIDemo</string>
+    <string name="status_ok">État sécurité : OK</string>
+    <string name="status_suspect">État sécurité : environnement suspect détecté</string>
+    <string name="native_disabled">Fonction native sensible désactivée</string>
+    <string name="calc_blocked">Calcul natif bloqué</string>
+    <string name="factorial_result">Factoriel de 10 = %d</string>
+    <string name="factorial_error">Erreur factoriel</string>
 </resources>
